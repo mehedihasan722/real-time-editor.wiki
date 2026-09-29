@@ -46,6 +46,8 @@ Open `http://localhost:3000/sign-in`. Clerk development instances may first redi
 
 - Flowboard Assist opens automatically on a blank board. Enter a goal or choose a suggestion to add editable, real-time template layers. Use the sparkle button to reopen it later.
 - Use the left toolbar to select, write, add sticky notes, create rectangles or ellipses, draw with the pen, and undo or redo changes.
+- Choose the plus button at the bottom of the creation toolbar to open Formats & Flows. Prototype, Diagram, Table, Timeline, Kanban, Doc, Slides, Activities, Talktrack, and Flows each insert editable Liveblocks layers at the center of the current view.
+- Diagram & Shapes opens a searchable library of editable SVG shapes. Manage shapes enables or hides Basic, Flowchart, Connector, Callout, UML, ERD, and AWS collections; the selection is validated with Zod and saved in the browser.
 - Scroll or use a trackpad to pan. Hold Ctrl/Cmd while scrolling, use `+` and `-`, or use the lower-right controls to zoom from 25% to 200%. The focus control resets the view to 100%.
 - Share copies the current board URL. Teammates must belong to the board's Clerk organization before Liveblocks grants room access.
 - The loading screen mirrors the final board chrome with accessible shimmer placeholders and respects reduced-motion preferences.
