@@ -40,6 +40,10 @@ npm run build
 node --test apps/web/tests/public-env.test.cjs
 ```
 
+The repository also runs these checks in `.github/workflows/quality.yml` for every pull request and push to `main`. The `/api/health` readiness endpoint returns HTTP 200 only when Clerk, Convex, and Liveblocks configuration is present, and returns HTTP 503 without exposing credentials when setup is incomplete.
+
+Production images use the Dockerfile's final non-root standalone server. Docker Compose selects the development target for hot reload. Only the two `NEXT_PUBLIC_*` values belong in Docker build arguments; provide Clerk and Liveblocks secrets when the container starts.
+
 Open `http://localhost:3000/sign-in`. Clerk development instances may first redirect through their account-domain handshake and then return to the local sign-in page.
 
 ## Board workspace controls
@@ -55,8 +59,13 @@ Open `http://localhost:3000/sign-in`. Clerk development instances may first redi
 - The plus button opens a searchable Tools and Marketplace catalog whose supported rows route to real templates, creation modes, and specialized sidebars.
 - Settings provides Light, Dark, and System appearance modes plus persistent canvas grid, high-contrast, and reduced-motion preferences. Theme and canvas settings apply to dashboards, dialogs, board chrome, skeletons, and diagram libraries.
 - The star in the board header toggles the current user's favourite state through Convex. The result updates reactively and appears under Favourite boards for the selected organization.
+- The dashboard list is a responsive data table with sortable Name, Created, and Owner columns, owner/date filters, a favourites-only switch, and a favourite button on each row. Grid view remains available.
+- Sticky notes include Arial, Calibri, Times New Roman, Georgia, Verdana, Courier New, and Comic Sans font choices. Sticker emoji scale with the resized layer bounds.
+- Hold and drag the middle mouse button to pan the board. The Object eraser removes a complete freehand stroke; the Partial eraser removes only the crossed portion. Smart drawing smooths curves and snaps near-straight strokes.
+- Flowboard Assist recognizes roadmap, flowchart, research, kanban, timeline, table, prototype, slides, document, retrospective, update, and diagram commands. A request such as `Create 5 sticky notes for launch ideas` creates the requested number of collaborative notes.
 - Scroll or use a trackpad to pan. Hold Ctrl/Cmd while scrolling, use `+` and `-`, or use the lower-right controls to zoom from 25% to 200%. The focus control resets the view to 100%.
 - Share copies the current board URL. Teammates must belong to the board's Clerk organization before Liveblocks grants room access.
+- Convex verifies the active Clerk organization for every board read and mutation, preventing a client from reading or changing another organization's board by supplying its ID.
 - The loading screen mirrors the final board chrome with accessible shimmer placeholders and respects reduced-motion preferences.
 
 ## Troubleshooting
