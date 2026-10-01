@@ -2,6 +2,7 @@
 
 Generated from the latest 20 commits on main. Maintained automatically after each push.
 
+- [1fd0667](https://github.com/mehedihasan722/real-time-editor/commit/1fd0667e02f77ccad3f0a8d093f2af3dd59070d9) 🎨 Redesign settings with account and appearance controls
 - [31f9ed3](https://github.com/mehedihasan722/real-time-editor/commit/31f9ed3121ef5235aa0a3b863ed8b0126203fa1a) ✨ Add collaborative planning workspaces and reference-inspired templates
 - [39c842d](https://github.com/mehedihasan722/real-time-editor/commit/39c842d510fb85e5330a789f998c09f25295607c) ✨ Harden production workflows, Assist, board exports and theme contrast
 - [8a84b9b](https://github.com/mehedihasan722/real-time-editor/commit/8a84b9b154574b1c9fd1697d96cbdc0473367728) 🎨 Fix template gallery dark theme contrast
@@ -21,4 +22,3 @@ Generated from the latest 20 commits on main. Maintained automatically after eac
 - [3a1beb1](https://github.com/mehedihasan722/real-time-editor/commit/3a1beb17247294b33280f9a6350fbe578ce8c83b) 🐛 Render Clerk routes for signed-out users
 - [fa34a72](https://github.com/mehedihasan722/real-time-editor/commit/fa34a7276de47e1900d5bbe671db37965b527d40) 🐛 Complete Clerk authentication setup
 - [b08ae75](https://github.com/mehedihasan722/real-time-editor/commit/b08ae75270abd106e1463c4fa1c0ec4fdbfc9acc) 🐛 Prevent startup crashes when Convex configuration is missing
-- [e33cf1e](https://github.com/mehedihasan722/real-time-editor/commit/e33cf1e3a78129825efe6bacbf012eba69a291d4) 🔒 Update Clerk and Next.js to patched compatible releases
