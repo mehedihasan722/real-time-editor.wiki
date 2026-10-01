@@ -2,6 +2,7 @@
 
 Generated from the latest 20 commits on main. Maintained automatically after each push.
 
+- [31f9ed3](https://github.com/mehedihasan722/real-time-editor/commit/31f9ed3121ef5235aa0a3b863ed8b0126203fa1a) ✨ Add collaborative planning workspaces and reference-inspired templates
 - [39c842d](https://github.com/mehedihasan722/real-time-editor/commit/39c842d510fb85e5330a789f998c09f25295607c) ✨ Harden production workflows, Assist, board exports and theme contrast
 - [8a84b9b](https://github.com/mehedihasan722/real-time-editor/commit/8a84b9b154574b1c9fd1697d96cbdc0473367728) 🎨 Fix template gallery dark theme contrast
 - [a99f4fc](https://github.com/mehedihasan722/real-time-editor/commit/a99f4fca65fe70034061c3cbabab5423f1f10a5c) 🐛 Fix invite dialog dark contrast and centered popup animation
@@ -21,4 +22,3 @@ Generated from the latest 20 commits on main. Maintained automatically after eac
 - [fa34a72](https://github.com/mehedihasan722/real-time-editor/commit/fa34a7276de47e1900d5bbe671db37965b527d40) 🐛 Complete Clerk authentication setup
 - [b08ae75](https://github.com/mehedihasan722/real-time-editor/commit/b08ae75270abd106e1463c4fa1c0ec4fdbfc9acc) 🐛 Prevent startup crashes when Convex configuration is missing
 - [e33cf1e](https://github.com/mehedihasan722/real-time-editor/commit/e33cf1e3a78129825efe6bacbf012eba69a291d4) 🔒 Update Clerk and Next.js to patched compatible releases
-- [c87d3a0](https://github.com/mehedihasan722/real-time-editor/commit/c87d3a0dcea84d64db78d496898c9a91dbfa57fa) 🚀 Move Flowboard to Turborepo and add installable workspace
