@@ -40,7 +40,7 @@ npm run build
 node --test apps/web/tests/public-env.test.cjs
 ```
 
-The repository also runs these checks in `.github/workflows/quality.yml` for every pull request and push to `main`. The `/api/health` readiness endpoint returns HTTP 200 only when Clerk, Convex, and Liveblocks configuration is present, and returns HTTP 503 without exposing credentials when setup is incomplete.
+The repository also runs these checks in `.github/workflows/quality.yml` for every pull request and push. The `/api/health` readiness endpoint returns HTTP 200 only when Clerk, Convex, and Liveblocks configuration is present, and returns HTTP 503 without exposing credentials when setup is incomplete.
 
 Production images use the Dockerfile's final non-root standalone server. Docker Compose selects the development target for hot reload. Only the two `NEXT_PUBLIC_*` values belong in Docker build arguments; provide Clerk and Liveblocks secrets when the container starts.
 
@@ -48,7 +48,7 @@ Open `http://localhost:3000/sign-in`. Clerk development instances may first redi
 
 ## Board workspace controls
 
-- Flowboard Assist opens automatically on a blank board. Its Zod-validated prompt becomes the workspace heading and a goal note, while keyword routing selects roadmap, flowchart, research, or ideation planning content. Suggestions use the same editable Liveblocks workflow.
+- Flowboard Assist opens on a blank board. AI board generation and Hermes chat use configured server endpoints. AI notes are previewed before insertion. Starter templates remain available without an AI provider.
 - Use the left toolbar to select, write, add sticky notes, create rectangles or ellipses, draw, and undo or redo changes. Sticky notes use a FigJam-inspired layout with roomy editable text, creator attribution, resize handles, and a dark selection toolbar.
 - Choose the plus button at the bottom of the creation toolbar to open Formats & Flows. Prototype, Diagram, Table, Timeline, Kanban, Doc, Slides, Activities, Talktrack, and Flows each insert editable Liveblocks layers at the center of the current view.
 - Diagram & Shapes opens a searchable library of editable SVG shapes. Manage shapes enables or hides Basic, Flowchart, Connector, Callout, UML, ERD, and AWS collections; the selection is validated with Zod and saved in the browser.
@@ -75,3 +75,11 @@ Open `http://localhost:3000/sign-in`. Clerk development instances may first redi
 - Protected pages return 404 or cannot sign in: confirm the Clerk keys belong to the same application and that `/sign-in` and `/sign-up` are configured as public routes.
 - Convex queries remain unauthenticated after Clerk sign-in: confirm the Clerk Convex integration is enabled, verify `CLERK_FRONTEND_API_URL` with `npx convex env get CLERK_FRONTEND_API_URL`, then deploy with `npx convex dev --once`.
 - `Cannot find module './<chunk>.js'` from `.next`: stop the development server, remove only `apps/web/.next`, and restart. Do not run `next build` concurrently with `next dev` because both use the generated `.next` directory.
+
+
+## Production operations
+
+- [Production and Vercel automation](Production)
+- [Hermes Agent and AI generation](AI-Assistant)
+- [Testing and release verification](Testing)
+- [Recent changes](Recent-Changes)
