@@ -2,6 +2,17 @@
 
 Generated from the latest 20 commits on main. Maintained automatically after each push.
 
+- [b193da4](https://github.com/mehedihasan722/real-time-editor/commit/b193da4a160eaf4a93dea0f4006373665abd2d9b) 🔀 Merge validated Flowboard workspace, docs, and arcade upgrades
+- [c2a7ef9](https://github.com/mehedihasan722/real-time-editor/commit/c2a7ef9457e6392075a3491d899fcd3308662246) ✅ Verify arcade recovery when headless WebGL is unavailable
+- [e3feb7b](https://github.com/mehedihasan722/real-time-editor/commit/e3feb7b76619d61983444c4c178625d240fd3081) 📝 Record completed integration regression results
+- [9fbd0b0](https://github.com/mehedihasan722/real-time-editor/commit/9fbd0b0cb1f5619610f0fe6fe69d91060ab086ed) 🎮 Redesign games and docs and remove standalone welcome site
+- [2986d32](https://github.com/mehedihasan722/real-time-editor/commit/2986d3245335377a30116775f89a4f296df6d951) ⬆️ Integrate development tooling branch
+- [d5549e6](https://github.com/mehedihasan722/real-time-editor/commit/d5549e6e97c0bb81d1feae8af3a722792731bf73) ⬆️ Integrate nanoid dependency branch
+- [3df37c3](https://github.com/mehedihasan722/real-time-editor/commit/3df37c3581521a25e58c954a451f3b1273348f1e) 🎨 Preserve validated home review carousel
+- [ab95023](https://github.com/mehedihasan722/real-time-editor/commit/ab9502372bcba54c0ff17bb410b5db237d2952aa) 🎨 Add editorial landing page and animated Blender workflow
+- [116e085](https://github.com/mehedihasan722/real-time-editor/commit/116e0858e98b0ad44d63039609ed4523fda9bb22) 🎨 Redesign authentication and add site-wide 3D visuals
+- [3ef35cc](https://github.com/mehedihasan722/real-time-editor/commit/3ef35cc3d6c8faaf1948bd36bd281d26a462b81b) 🎨 Add Blender animated isometric workspace studio
+- [aa136e0](https://github.com/mehedihasan722/real-time-editor/commit/aa136e0c889c3b05b0c4643e056b28bc0a73855d) ✨ Add workspace cloud services and animated Blender previews
 - [c4aa139](https://github.com/mehedihasan722/real-time-editor/commit/c4aa13965160b64bb4e40567e773a88883ef2a95) 🛡️ Harden production readiness and maintain GitHub workflow
 - [cf07996](https://github.com/mehedihasan722/real-time-editor/commit/cf07996f838b66d899045b8300f9bfd5e9054dbe) Polish responsive workspace navigation and animated home carousel
 - [102d7ff](https://github.com/mehedihasan722/real-time-editor/commit/102d7ffcfb68ce6b2c76cc98ca764c24845fff24) 🐛 Highlight the active sidebar section by route
@@ -11,14 +22,3 @@ Generated from the latest 20 commits on main. Maintained automatically after eac
 - [501a219](https://github.com/mehedihasan722/real-time-editor/commit/501a2196bca0f6f6956059cade9401b889548356) ✨ Add compact board pagination and distinct type previews
 - [9e324af](https://github.com/mehedihasan722/real-time-editor/commit/9e324af388792ff95ae3d6f4d5ee209f8bfed0c3) 🎨 Align admin dashboard with Flowboard light and dark themes
 - [3ddb2cd](https://github.com/mehedihasan722/real-time-editor/commit/3ddb2cdee4d4399b502b5ea284b9c765ee082c2d) ✨ Add admin role controls, visible deletion and world dashboard
-- [6f39e76](https://github.com/mehedihasan722/real-time-editor/commit/6f39e76ff9afff0aee123332c0590d61aef62c50) ✨ Add collaborative Canvas 2D engine with secure vector persistence
-- [d0c7386](https://github.com/mehedihasan722/real-time-editor/commit/d0c7386eb8dd149cfcf8d9a03ba19bb77a51a272) ✨ Upgrade Flowboard enterprise architecture and collaboration reliability
-- [f09206f](https://github.com/mehedihasan722/real-time-editor/commit/f09206f4f03c3bce492cc22bd4b3bdec57b70f87) 🐛 Fix local development hostname and AI response configuration
-- [1fd0667](https://github.com/mehedihasan722/real-time-editor/commit/1fd0667e02f77ccad3f0a8d093f2af3dd59070d9) 🎨 Redesign settings with account and appearance controls
-- [31f9ed3](https://github.com/mehedihasan722/real-time-editor/commit/31f9ed3121ef5235aa0a3b863ed8b0126203fa1a) ✨ Add collaborative planning workspaces and reference-inspired templates
-- [39c842d](https://github.com/mehedihasan722/real-time-editor/commit/39c842d510fb85e5330a789f998c09f25295607c) ✨ Harden production workflows, Assist, board exports and theme contrast
-- [8a84b9b](https://github.com/mehedihasan722/real-time-editor/commit/8a84b9b154574b1c9fd1697d96cbdc0473367728) 🎨 Fix template gallery dark theme contrast
-- [a99f4fc](https://github.com/mehedihasan722/real-time-editor/commit/a99f4fca65fe70034061c3cbabab5423f1f10a5c) 🐛 Fix invite dialog dark contrast and centered popup animation
-- [3e2d4a4](https://github.com/mehedihasan722/real-time-editor/commit/3e2d4a43bc846b042dddb613eb910229aec7f481) fix: provide CI env file for Compose validation
-- [ede7522](https://github.com/mehedihasan722/real-time-editor/commit/ede7522354f39cb7a29ae370ad109f629480d0b1) Add 3D arcade and production workspace improvements
-- [3c26b8d](https://github.com/mehedihasan722/real-time-editor/commit/3c26b8d53ffc3f4298423eef79c3b5a51052a2af) ⬆️ feat: upgrade dependencies and refine collaboration UI
