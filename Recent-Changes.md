@@ -2,6 +2,7 @@
 
 Generated from the latest 20 commits on main. Maintained automatically after each push.
 
+- [d442d9f](https://github.com/mehedihasan722/real-time-editor/commit/d442d9f3f12087be8e8537f623a6723436a93499) 🐛 Fix Assist recovery and responsive board controls \(\#10\)
 - [49f3807](https://github.com/mehedihasan722/real-time-editor/commit/49f38071db955917a84f61bdb488475081049375) 🔀 Restore Flowboard sign-in, Gemini and worker motion
 - [c2b82fd](https://github.com/mehedihasan722/real-time-editor/commit/c2b82fd86d75b6328e919fe464141cb538eee5bd) ⬆️ Update Turborepo and patch Next.js security advisories
 - [f0a1590](https://github.com/mehedihasan722/real-time-editor/commit/f0a1590660613e18f5f236de3678205c2341e6e1) 🐛 Restore branded sign-in, Gemini chat and parcel-carrying workers
@@ -21,4 +22,3 @@ Generated from the latest 20 commits on main. Maintained automatically after eac
 - [c4aa139](https://github.com/mehedihasan722/real-time-editor/commit/c4aa13965160b64bb4e40567e773a88883ef2a95) 🛡️ Harden production readiness and maintain GitHub workflow
 - [cf07996](https://github.com/mehedihasan722/real-time-editor/commit/cf07996f838b66d899045b8300f9bfd5e9054dbe) Polish responsive workspace navigation and animated home carousel
 - [102d7ff](https://github.com/mehedihasan722/real-time-editor/commit/102d7ffcfb68ce6b2c76cc98ca764c24845fff24) 🐛 Highlight the active sidebar section by route
-- [48ece63](https://github.com/mehedihasan722/real-time-editor/commit/48ece6352c8b8a27f7759e184fc2a3a5f4a3e8e5) ✨ Add Assist file and folder attachments and connection diagnostics
