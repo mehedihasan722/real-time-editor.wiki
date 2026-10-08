@@ -2,6 +2,9 @@
 
 Generated from the latest 20 commits on main. Maintained automatically after each push.
 
+- [49f3807](https://github.com/mehedihasan722/real-time-editor/commit/49f38071db955917a84f61bdb488475081049375) 🔀 Restore Flowboard sign-in, Gemini and worker motion
+- [c2b82fd](https://github.com/mehedihasan722/real-time-editor/commit/c2b82fd86d75b6328e919fe464141cb538eee5bd) ⬆️ Update Turborepo and patch Next.js security advisories
+- [f0a1590](https://github.com/mehedihasan722/real-time-editor/commit/f0a1590660613e18f5f236de3678205c2341e6e1) 🐛 Restore branded sign-in, Gemini chat and parcel-carrying workers
 - [64e181e](https://github.com/mehedihasan722/real-time-editor/commit/64e181ed25e3e8b09a65e6a13d1bab01eb2e8a1f) 🔀 Merge stable authentication contrast checks
 - [46635c3](https://github.com/mehedihasan722/real-time-editor/commit/46635c30c9da25c7c31700a10bc4798d8527eac1) ✅ Stabilize authentication theme contrast initialization
 - [b193da4](https://github.com/mehedihasan722/real-time-editor/commit/b193da4a160eaf4a93dea0f4006373665abd2d9b) 🔀 Merge validated Flowboard workspace, docs, and arcade upgrades
@@ -19,6 +22,3 @@ Generated from the latest 20 commits on main. Maintained automatically after eac
 - [cf07996](https://github.com/mehedihasan722/real-time-editor/commit/cf07996f838b66d899045b8300f9bfd5e9054dbe) Polish responsive workspace navigation and animated home carousel
 - [102d7ff](https://github.com/mehedihasan722/real-time-editor/commit/102d7ffcfb68ce6b2c76cc98ca764c24845fff24) 🐛 Highlight the active sidebar section by route
 - [48ece63](https://github.com/mehedihasan722/real-time-editor/commit/48ece6352c8b8a27f7759e184fc2a3a5f4a3e8e5) ✨ Add Assist file and folder attachments and connection diagnostics
-- [8d2c511](https://github.com/mehedihasan722/real-time-editor/commit/8d2c511ea3e68e5e5988bdf25fcc27701de22241) ✨ Fix drawing lifecycle and add AI providers and flowchart picker
-- [fa65c2b](https://github.com/mehedihasan722/real-time-editor/commit/fa65c2bf861cb0cebcd1498045c028d4d6ec41e6) 🐛 Fix board action menu focus locks and page jumps
-- [501a219](https://github.com/mehedihasan722/real-time-editor/commit/501a2196bca0f6f6956059cade9401b889548356) ✨ Add compact board pagination and distinct type previews
